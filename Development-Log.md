@@ -1,7 +1,7 @@
 ### Tuesday, November 12, 2024
 
 Repository created for version 2 of the blog web app. This new version follows:
-- Two months of developing a fully working but limited version of the web app blog,
+- Two months of developing a fully working version of the web app blog,
 - Two months of prototyping and feature development,
 - A complete UX redesign,
 - Custom implementation of key functionalities.
