@@ -15,6 +15,5 @@ Repository created for version 2 of the blog web app. This new version follows:
   - Mobile swipe gestures
   
 **Next Steps:**
+- Complete Refactoring of version 1
 - Merge prototype features into main codebase
-- Implement custom notification system
-- Develop new deletion/restore workflow
